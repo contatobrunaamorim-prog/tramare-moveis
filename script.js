@@ -1102,8 +1102,12 @@ document.addEventListener("click", function(e) {
 window.addEventListener("resize", ajustarEspacamentoProdutos);
 
 const observador = new MutationObserver(function() {
-  setTimeout(ajustarEspacamentoProdutos, 50);
+  if (document.querySelector(".container-new-duplicado .produtos-list")) {
+    setTimeout(ajustarEspacamentoProdutos, 300);
+  }
 });
-observador.observe(document.body, { childList: true, subtree: true });
-});
+observador.observe(
+  document.querySelector(".container-new-duplicado") || document.body,
+  { childList: true, subtree: true }
+);
 }

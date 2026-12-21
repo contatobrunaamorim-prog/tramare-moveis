@@ -1113,13 +1113,5 @@ document.addEventListener("click", function(e) {
 
 window.addEventListener("resize", agendarAjusteProdutos);
 
-const observador = new MutationObserver(function() {
-  if (document.querySelector(".container-new-duplicado .produtos-list")) {
-    agendarAjusteProdutos();
-  }
 });
-
-observador.observe(
-  document.querySelector(".container-new-duplicado") || document.body,
-  { childList: true, subtree: true }
-);
+}

@@ -1084,30 +1084,42 @@ console.log("Categoria é Sofá?", isSofa());
 });
 }
 }
-  ajustarEspacamentoProdutos();
+  let ajusteAgendado = false;
+
+function agendarAjusteProdutos() {
+  if (ajusteAgendado) return;
+
+  ajusteAgendado = true;
+
+  requestAnimationFrame(function() {
+    ajusteAgendado = false;
+    ajustarEspacamentoProdutos();
+  });
+}
+
+ajustarEspacamentoProdutos();
 
 document.addEventListener("change", function(e) {
   if (e.target.id === "category-filter") {
-    setTimeout(ajustarEspacamentoProdutos, 150);
-    setTimeout(ajustarEspacamentoProdutos, 400);
+    agendarAjusteProdutos();
   }
 });
 
 document.addEventListener("click", function(e) {
   if (e.target.closest(".home-produtos-container .w-dyn-item")) {
-    setTimeout(ajustarEspacamentoProdutos, 200);
+    agendarAjusteProdutos();
   }
 }, true);
 
-window.addEventListener("resize", ajustarEspacamentoProdutos);
+window.addEventListener("resize", agendarAjusteProdutos);
 
 const observador = new MutationObserver(function() {
   if (document.querySelector(".container-new-duplicado .produtos-list")) {
-    setTimeout(ajustarEspacamentoProdutos, 300);
+    agendarAjusteProdutos();
   }
 });
+
 observador.observe(
   document.querySelector(".container-new-duplicado") || document.body,
   { childList: true, subtree: true }
 );
-}

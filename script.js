@@ -676,12 +676,12 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   modalCores.appendChild(botaoWhatsApp);
 }
 
-    if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras) {
-      modalCores.style.display = "flex";
-      modalCores.style.flexDirection = "column";
-    } else {
-      modalCores.style.display = "none";
-    }
+    if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isOmbrelones) {
+  modalCores.style.display = "flex";
+  modalCores.style.flexDirection = "column";
+} else {
+  modalCores.style.display = "none";
+}
   }
 
     modal.style.setProperty("display", "flex", "important");

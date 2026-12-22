@@ -1030,7 +1030,17 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     const ordemNormalizada = ordem.map(normalizar);
-
+    console.table(
+  produtos.map(item => {
+    const nome = item.querySelector(".produto-nome-hidden")?.textContent || "";
+    return {
+      categoria,
+      nomeCapturado: nome,
+      nomeNormalizado: normalizar(nome),
+      posicaoNaOrdem: ordemNormalizada.indexOf(normalizar(nome))
+    };
+  })
+);
     const ordenados = produtos
       .map((item, indice) => ({
         item,

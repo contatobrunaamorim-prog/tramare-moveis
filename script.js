@@ -887,43 +887,111 @@ document.addEventListener("DOMContentLoaded", function () {
 {
 document.addEventListener("DOMContentLoaded", function () {
   const ordemCategorias = {
-    "Balanços": [
-      "BALANÇO KYOTO",
-      "BALANÇO PÉTALAS",
-      "BALANÇO BORA BORA",
-      "BALANÇO PITOHUI",
-      "BALANÇO NINHO PIMPÃO"
-    ],
-    "Banquetas": [
-      "BANQUETA VILLA MAR",
-      "BANQUETA TULUM",
-      "BANQUETA SICÍLIA",
-      "BANQUETA VIVARE",
-      "BANQUETA ILHA BELA",
-      "BANQUETA AZALÉIA",
-      "BANQUETA CORAL",
-      "BANQUETA DUNA",
-      "BANQUETA GUARAPÓ",
-      "BANQUETA DALLAS"
-    ],
-    "Cadeiras": [
-      "CADEIRA TULUM",
-      "CADEIRA VINALES",
-      "CADEIRA VILLA MAR",
-      "POLTRONA ORLA",
-      "CADEIRA CORAL",
-      "CADEIRA CORAL PLUS",
-      "CADEIRA ILHA BELA",
-      "CADEIRA DUNA",
-      "CADEIRA AZALÉIA",
-      "CADEIRA IRLANDA",
-      "CADEIRA BRISA",
-      "CADEIRA SICÍLIA",
-      "CADEIRA VIVARE",
-      "CADEIRA BARCELONA"
-    ]
-  };
+  "Balanços": [
+    "BALANÇO KYOTO",
+    "BALANÇO PÉTALAS",
+    "BALANÇO BORA BORA",
+    "BALANÇO PITOHUI",
+    "BALANÇO NINHO PIMPÃO"
+  ],
 
+  "Banquetas": [
+    "BANQUETA VILLA MAR",
+    "BANQUETA TULUM",
+    "BANQUETA SICÍLIA",
+    "BANQUETA VIVARE",
+    "BANQUETA ILHA BELA",
+    "BANQUETA AZALÉIA",
+    "BANQUETA CORAL",
+    "BANQUETA DUNA",
+    "BANQUETA GUARAPÓ",
+    "BANQUETA DALLAS"
+  ],
+
+  "Cadeiras": [
+    "CADEIRA TULUM",
+    "CADEIRA VINALES",
+    "CADEIRA VILLA MAR",
+    "POLTRONA ORLA",
+    "CADEIRA CORAL",
+    "CADEIRA CORAL PLUS",
+    "CADEIRA ILHA BELA",
+    "CADEIRA DUNA",
+    "CADEIRA AZALÉIA",
+    "CADEIRA IRLANDA",
+    "CADEIRA BRISA",
+    "CADEIRA SICÍLIA",
+    "CADEIRA VIVARE",
+    "CADEIRA BARCELONA"
+  ],
+
+  "Chaises": [
+    "CHAISE VIVARE",
+    "CHAISE ARACAJU",
+    "CHAISE FORTALEZA",
+    "CHAISE STILO"
+  ],
+
+  "Espreguiçadeiras": [
+    "ESPREGUIÇADEIRA ILHA BELA",
+    "ESPREGUIÇADEIRA SOLAR",
+    "ESPREGUIÇADEIRA IBIZA",
+    "ESPREGUIÇADEIRA VERANEIO"
+  ],
+
+  "Mesas": [
+    "MESA DILLUS",
+    "MESA DUNA",
+    "MESA JOY",
+    "MESA TULUM",
+    "MESA GARDENA",
+    "MESA GUARAPÓ",
+    "MESA TREVISO",
+    "MESA PRISMA",
+    "MESA VIVARE",
+    "MESA SOLENE"
+  ],
+
+  "Poltronas": [
+    "POLTRONA AURORA",
+    "POLTRONA CAPRI",
+    "POLTRONA COALA",
+    "POLTRONA ACAPULCO",
+    "POLTRONA ANGRA",
+    "POLTRONA POENTE"
+  ],
+
+  "Ombrelones": [
+    "OMBRELONE PREMIUM CENTRAL",
+    "OMBRELONE SMART",
+    "OMBRELONE SLIM",
+    "OMBRELONE PREMIUM",
+    "OMBRELONE MOR",
+    "GUARDA-SOL MOR CENTRAL",
+    "OMBRELONE BÚZIOS"
+  ],
+
+  "Sofás": [
+    "SOFÁ LAGUNA",
+    "SOFÁ SANTORINI",
+    "SOFÁ NATURE",
+    "SOFÁ LIVE",
+    "SOFÁ MARÉ",
+    "SOFÁ RIVIERA",
+    "SOFÁ VIVARE",
+    "SOFÁ WOOD GARDEN",
+    "SOFÁ SOLARES",
+    "SOFÁ KODUS",
+    "SOFÁ MAUI",
+    "SOFÁ MAIORCA",
+    "SOFÁ MÔNACO",
+    "SOFÁ SUNSET",
+    "SOFÁ KAUAI",
+    "SOFÁ SERRANO",
+    "SOFÁ ATLÂNTICO"
+  ]
+};
+  
   function normalizar(texto) {
     return (texto || "")
       .toLowerCase()

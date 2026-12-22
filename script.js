@@ -1009,25 +1009,29 @@ document.addEventListener("DOMContentLoaded", function () {
     return cat.includes("sofa");
   }
 
- function ordenarProdutos(lista) {
+
+function ordenarProdutos(lista) {
   if (!lista) return;
 
   Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
+    const normalizarNome = texto =>
+      normalizar(texto).replace(/\s+/g, " ");
+
+    const ordemNormalizada = ordem.map(normalizarNome);
+
     const produtos = Array.from(lista.children).filter(item => {
       const categoriaItem =
         item.querySelector(".produto-categoria-dado")?.textContent || "";
 
-      return normalizar(categoriaItem) === normalizar(categoria);
+      return normalizarNome(categoriaItem) === normalizarNome(categoria);
     });
 
-    const ordemNormalizada = ordem.map(normalizar);
-
     produtos.sort((a, b) => {
-      const nomeA = normalizar(
+      const nomeA = normalizarNome(
         a.querySelector(".produto-nome-hidden")?.textContent || ""
       );
 
-      const nomeB = normalizar(
+      const nomeB = normalizarNome(
         b.querySelector(".produto-nome-hidden")?.textContent || ""
       );
 
@@ -1040,19 +1044,22 @@ document.addEventListener("DOMContentLoaded", function () {
       );
     });
 
-    let indiceProduto = 0;
+    const posicoes = Array.from(lista.children)
+      .map((item, indice) => {
+        const categoriaItem =
+          item.querySelector(".produto-categoria-dado")?.textContent || "";
 
-    Array.from(lista.children).forEach(item => {
-      const categoriaItem =
-        item.querySelector(".produto-categoria-dado")?.textContent || "";
+        return normalizarNome(categoriaItem) === normalizarNome(categoria)
+          ? indice
+          : -1;
+      })
+      .filter(indice => indice !== -1);
 
-      if (normalizar(categoriaItem) === normalizar(categoria)) {
-        lista.insertBefore(produtos[indiceProduto++], item);
-      }
+    posicoes.forEach((posicao, indice) => {
+      lista.replaceChild(produtos[indice], lista.children[posicao]);
     });
   });
 }
-
     const ordemNormalizada = ordem.map(normalizar);
     console.table(
   produtos.map(item => {

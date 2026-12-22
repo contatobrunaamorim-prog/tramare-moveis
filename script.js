@@ -883,123 +883,116 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 }
 
-// ===== SCRIPT ORIGINAL 7 =====
+// ===== SCRIPT 7 CORRIGIDO =====
 {
 document.addEventListener("DOMContentLoaded", function () {
   const ordemCategorias = {
-  "Balanços": [
-    "BALANÇO KYOTO",
-    "BALANÇO PÉTALAS",
-    "BALANÇO BORA BORA",
-    "BALANÇO PITOHUI",
-    "BALANÇO NINHO PIMPÃO"
-  ],
+    "Balanços": [
+      "BALANÇO KYOTO",
+      "BALANÇO PÉTALAS",
+      "BALANÇO BORA BORA",
+      "BALANÇO PITOHUI",
+      "BALANÇO NINHO PIMPÃO"
+    ],
+    "Banquetas": [
+      "BANQUETA VILLA MAR",
+      "BANQUETA TULUM",
+      "BANQUETA SICÍLIA",
+      "BANQUETA VIVARE",
+      "BANQUETA ILHA BELA",
+      "BANQUETA AZALÉIA",
+      "BANQUETA CORAL",
+      "BANQUETA DUNA",
+      "BANQUETA GUARAPÓ",
+      "BANQUETA DALLAS"
+    ],
+    "Cadeiras": [
+      "CADEIRA TULUM",
+      "CADEIRA VINALES",
+      "CADEIRA VILLA MAR",
+      "POLTRONA ORLA",
+      "CADEIRA CORAL",
+      "CADEIRA CORAL PLUS",
+      "CADEIRA ILHA BELA",
+      "CADEIRA DUNA",
+      "CADEIRA AZALÉIA",
+      "CADEIRA IRLANDA",
+      "CADEIRA BRISA",
+      "CADEIRA SICÍLIA",
+      "CADEIRA VIVARE",
+      "CADEIRA BARCELONA"
+    ],
+    "Chaises": [
+      "CHAISE VIVARE",
+      "CHAISE ARACAJU",
+      "CHAISE FORTALEZA",
+      "CHAISE LIVE",
+      "CHAISE STILO"
+    ],
+    "Espreguiçadeiras": [
+      "ESPREGUIÇADEIRA ILHA BELA",
+      "ESPREGUIÇADEIRA SOLAR",
+      "ESPREGUIÇADEIRA IBIZA",
+      "ESPREGUIÇADEIRA VERANEIO"
+    ],
+    "Mesas": [
+      "MESA DILLUS",
+      "MESA DUNA",
+      "MESA JOY",
+      "MESA TULUM",
+      "MESA GARDENA",
+      "MESA GARDENA",
+      "MESA GUARAPÓ",
+      "MESA TREVISO",
+      "MESA PRISMA",
+      "MESA VIVARE",
+      "MESA SOLENE"
+    ],
+    "Poltronas": [
+      "POLTRONA AURORA",
+      "POLTRONA CAPRI",
+      "POLTRONA COALA",
+      "POLTRONA ACAPULCO",
+      "POLTRONA ANGRA",
+      "POLTRONA POENTE"
+    ],
+    "Ombrelones": [
+      "OMBRELONE PREMIUM CENTRAL",
+      "OMBRELONE SMART",
+      "OMBRELONE SLIM",
+      "OMBRELONE PREMIUM",
+      "OMBRELONE MOR",
+      "GUARDA-SOL MOR CENTRAL",
+      "OMBRELONE BÚZIOS"
+    ],
+    "Sofás": [
+      "SOFÁ LAGUNA",
+      "SOFÁ SANTORINI",
+      "SOFÁ NATURE",
+      "SOFÁ LIVE",
+      "SOFÁ MARÉ",
+      "SOFÁ RIVIERA",
+      "SOFÁ VIVARE",
+      "SOFÁ WOOD GARDEN",
+      "SOFÁ SOLARES",
+      "SOFÁ KODUS",
+      "SOFÁ MAUI",
+      "SOFÁ MAIORCA",
+      "SOFÁ MÔNACO",
+      "SOFÁ SUNSET",
+      "SOFÁ KAUAI",
+      "SOFÁ SERRANO",
+      "SOFÁ ATLÂNTICO"
+    ]
+  };
 
-  "Banquetas": [
-    "BANQUETA VILLA MAR",
-    "BANQUETA TULUM",
-    "BANQUETA SICÍLIA",
-    "BANQUETA VIVARE",
-    "BANQUETA ILHA BELA",
-    "BANQUETA AZALÉIA",
-    "BANQUETA CORAL",
-    "BANQUETA DUNA",
-    "BANQUETA GUARAPÓ",
-    "BANQUETA DALLAS"
-  ],
-
-  "Cadeiras": [
-    "CADEIRA TULUM",
-    "CADEIRA VINALES",
-    "CADEIRA VILLA MAR",
-    "POLTRONA ORLA",
-    "CADEIRA CORAL",
-    "CADEIRA CORAL PLUS",
-    "CADEIRA ILHA BELA",
-    "CADEIRA DUNA",
-    "CADEIRA AZALÉIA",
-    "CADEIRA IRLANDA",
-    "CADEIRA BRISA",
-    "CADEIRA SICÍLIA",
-    "CADEIRA VIVARE",
-    "CADEIRA BARCELONA"
-  ],
-
-  "Chaises": [
-    "CHAISE VIVARE",
-    "CHAISE ARACAJU",
-    "CHAISE FORTALEZA",
-    "CHAISE LIVE",
-    "CHAISE STILO"
-  ],
-
-  "Espreguiçadeiras": [
-    "ESPREGUIÇADEIRA ILHA BELA",
-    "ESPREGUIÇADEIRA SOLAR",
-    "ESPREGUIÇADEIRA IBIZA",
-    "ESPREGUIÇADEIRA VERANEIO"
-  ],
-
-  "Mesas": [
-    "MESA DILLUS",
-    "MESA DUNA",
-    "MESA JOY",
-    "MESA TULUM",
-    "MESA GARDENA",
-    "MESA GARDENA",
-    "MESA GUARAPÓ",
-    "MESA TREVISO",
-    "MESA PRISMA",
-    "MESA VIVARE",
-    "MESA SOLENE"
-  ],
-
-  "Poltronas": [
-    "POLTRONA AURORA",
-    "POLTRONA CAPRI",
-    "POLTRONA COALA",
-    "POLTRONA ACAPULCO",
-    "POLTRONA ANGRA",
-    "POLTRONA POENTE"
-  ],
-
-  "Ombrelones": [
-    "OMBRELONE PREMIUM CENTRAL",
-    "OMBRELONE SMART",
-    "OMBRELONE SLIM",
-    "OMBRELONE PREMIUM",
-    "OMBRELONE MOR",
-    "GUARDA-SOL MOR CENTRAL",
-    "OMBRELONE BÚZIOS"
-  ],
-
-  "Sofás": [
-    "SOFÁ LAGUNA",
-    "SOFÁ SANTORINI",
-    "SOFÁ NATURE",
-    "SOFÁ LIVE",
-    "SOFÁ MARÉ",
-    "SOFÁ RIVIERA",
-    "SOFÁ VIVARE",
-    "SOFÁ WOOD GARDEN",
-    "SOFÁ SOLARES",
-    "SOFÁ KODUS",
-    "SOFÁ MAUI",
-    "SOFÁ MAIORCA",
-    "SOFÁ MÔNACO",
-    "SOFÁ SUNSET",
-    "SOFÁ KAUAI",
-    "SOFÁ SERRANO",
-    "SOFÁ ATLÂNTICO"
-  ]
-};
-  
   function normalizar(texto) {
     return (texto || "")
       .toLowerCase()
       .trim()
       .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "");
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\s+/g, " ");
   }
 
   function isSofa() {
@@ -1009,255 +1002,160 @@ document.addEventListener("DOMContentLoaded", function () {
     return cat.includes("sofa");
   }
 
+  function ordenarProdutos(lista) {
+    if (!lista) return;
 
+    const itens = Array.from(lista.children);
+    const novaOrdem = [...itens];
 
-function ordenarProdutos(lista) {
-  if (!lista) return;
-
-  const itens = Array.from(lista.children);
-  const novaOrdem = [...itens];
-
-  Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
-    const produtos = itens.filter(item => {
-      const categoriaItem =
-        item.querySelector(".produto-categoria-dado")?.textContent || "";
-
-      return normalizar(categoriaItem) === normalizar(categoria);
-    });
-
-    const posicoes = itens
-      .map((item, indice) => {
-        const categoriaItem =
-          item.querySelector(".produto-categoria-dado")?.textContent || "";
-
-        return normalizar(categoriaItem) === normalizar(categoria)
-          ? indice
-          : -1;
-      })
-      .filter(indice => indice !== -1);
-
-    const ordemNormalizada = ordem.map(nome =>
-      normalizar(nome).replace(/\s+/g, " ")
-    );
-
-    const ordenados = produtos
-      .map((item, indice) => ({
-        item,
-        indice,
-        nome: normalizar(
-          item.querySelector(".produto-nome-hidden")?.textContent || ""
-        ).replace(/\s+/g, " ")
-      }))
-      .sort((a, b) => {
-        const posA = ordemNormalizada.indexOf(a.nome);
-        const posB = ordemNormalizada.indexOf(b.nome);
-
-        return (
-          (posA === -1 ? 999 : posA) -
-          (posB === -1 ? 999 : posB) ||
-          a.indice - b.indice
-        );
+    Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
+      const produtos = itens.filter(item => {
+        const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
+        return normalizar(categoriaItem) === normalizar(categoria);
       });
 
-    posicoes.forEach((posicao, indice) => {
-      novaOrdem[posicao] = ordenados[indice].item;
-    });
-  });
+      if (produtos.length === 0) return;
 
-  lista.replaceChildren(...novaOrdem);
-}
-    const ordemNormalizada = ordem.map(normalizar);
-    console.table(
-  produtos.map(item => {
-    const nome = item.querySelector(".produto-nome-hidden")?.textContent || "";
-    return {
-      categoria,
-      nomeCapturado: nome,
-      nomeNormalizado: normalizar(nome),
-      posicaoNaOrdem: ordemNormalizada.indexOf(normalizar(nome))
-    };
-  })
-);
-    const ordenados = produtos
-      .map((item, indice) => ({
-        item,
-        indice,
-        nome: normalizar(
-          item.querySelector(".produto-nome-hidden")?.textContent || ""
-        )
-      }))
-      .sort((a, b) => {
-        const posA = ordemNormalizada.indexOf(a.nome);
-        const posB = ordemNormalizada.indexOf(b.nome);
+      const posicoes = itens
+        .map((item, indice) => {
+          const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
+          return normalizar(categoriaItem) === normalizar(categoria) ? indice : -1;
+        })
+        .filter(indice => indice !== -1);
 
-        return (
-          (posA === -1 ? 999 : posA) -
-          (posB === -1 ? 999 : posB) ||
-          a.indice - b.indice
-        );
+      const ordemNormalizada = ordem.map(nome => normalizar(nome));
+
+      const ordenados = produtos
+        .map((item, indice) => ({
+          item,
+          indice,
+          nome: normalizar(item.querySelector(".produto-nome-hidden")?.textContent || "")
+        }))
+        .sort((a, b) => {
+          const posA = ordemNormalizada.indexOf(a.nome);
+          const posB = ordemNormalizada.indexOf(b.nome);
+          return (posA === -1 ? 999 : posA) - (posB === -1 ? 999 : posB) || a.indice - b.indice;
+        });
+
+      posicoes.forEach((posicao, indice) => {
+        if (ordenados[indice]) {
+          novaOrdem[posicao] = ordenados[indice].item;
+        }
       });
-
-    posicoes.forEach((posicao, indice) => {
-      novaOrdem[posicao] = ordenados[indice].item;
     });
-  });
 
-  const mudou = novaOrdem.some(
-    (item, indice) => item !== itens[indice]
-  );
-
-  if (mudou) {
-    const fragmento = document.createDocumentFragment();
-
-    novaOrdem.forEach(item => fragmento.appendChild(item));
-
-    lista.appendChild(fragmento);
+    lista.replaceChildren(...novaOrdem);
   }
-}
-  
-function ajustarEspacamentoProdutos() {
-  const lista = document.querySelector(".container-new-duplicado .produtos-list");
-  if (!lista) return;
-console.log("Categoria é Sofá?", isSofa());
-  console.log("EXECUTANDO ORDENAÇÃO AUTOMÁTICA");
 
-ordenarProdutos(lista);
+  function ajustarEspacamentoProdutos() {
+    const lista = document.querySelector(".container-new-duplicado .produtos-list");
+    if (!lista) return;
 
-console.log(
-  "RESULTADO DA ORDENAÇÃO:",
-  Array.from(lista.children)
-    .filter(item => normalizar(item.querySelector(".produto-categoria-dado")?.textContent) === "mesas")
-    .map(item => item.querySelector(".produto-nome-hidden")?.textContent.trim())
-);
+    ordenarProdutos(lista);
 
-  if (isSofa()) {
-    // SOFÁ: 1 por linha
-    lista.style.setProperty("display", "grid", "important");
-    lista.style.setProperty("grid-template-columns", "1fr", "important");
-    lista.style.setProperty("width", "100%", "important");
-    lista.style.setProperty("justify-items", "center", "important");
-    lista.style.setProperty("gap", "40px", "important");
+    if (isSofa()) {
+      lista.style.setProperty("display", "grid", "important");
+      lista.style.setProperty("grid-template-columns", "1fr", "important");
+      lista.style.setProperty("width", "100%", "important");
+      lista.style.setProperty("justify-items", "center", "important");
+      lista.style.setProperty("gap", "40px", "important");
 
-    lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
-      trigger.style.setProperty("width", "100%", "important");
-      trigger.style.setProperty("max-width", "1800px", "important");
-
-      const img = trigger.querySelector(".image-19-copy, .produto-img1");
-      if (img) {
-        img.style.setProperty("height", "620px", "important");
-        img.style.setProperty("min-height", "620px", "important");
-        img.style.setProperty("max-height", "620px", "important");
-        img.style.setProperty("object-fit", "cover", "important");
-        img.style.setProperty("width", "100%", "important");
-        img.style.setProperty("max-width", "1800px", "important");
-      }
-    });
-         lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
-    // Esconde qualquer imagem que não seja a principal
-    const todasImagens = trigger.querySelectorAll("img");
-    todasImagens.forEach(function(img) {
-      if (!img.classList.contains("image-19-copy") && !img.classList.contains("produto-img1")) {
-        img.style.setProperty("display", "none", "important");
-        img.style.setProperty("visibility", "hidden", "important");
-        img.style.setProperty("width", "0", "important");
-        img.style.setProperty("height", "0", "important");
-        img.style.setProperty("position", "absolute", "important");
-        img.style.setProperty("opacity", "0", "important");
-      }
-    });
-
-    // Força a principal
-    const principal = trigger.querySelector(".image-19-copy, .produto-img1");
-    if (principal) {
-      principal.style.setProperty("display", "block", "important");
-      principal.style.setProperty("width", "100%", "important");
-      principal.style.setProperty("height", "300px", "important");
-      principal.style.setProperty("object-fit", "contain", "important");
-      principal.style.setProperty("border-radius", "18px", "important");
-      principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
-      principal.style.setProperty("opacity", "1", "important");
-      principal.style.setProperty("position", "relative", "important");
-    }
-  });
- } else {
-  // TODAS AS OUTRAS: 3 por linha
-  lista.style.setProperty("display", "grid", "important");
-  lista.style.setProperty("grid-template-columns", "repeat(3, minmax(240px, 1fr))", "important");
-  lista.style.setProperty("width", "100%", "important");
-  lista.style.setProperty("max-width", "1100px", "important");
-  lista.style.setProperty("margin", "0 auto", "important");
-  lista.style.setProperty("justify-content", "center", "important");
-  lista.style.setProperty("gap", "16px", "important");
-
-  lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
-    trigger.style.setProperty("width", "100%", "important");
-    trigger.style.setProperty("max-width", "280px", "important");
-
-    const img = trigger.querySelector(".image-19-copy");
-    if (img) {
-      img.style.removeProperty("height");
-      img.style.removeProperty("min-height");
-      img.style.removeProperty("max-height");
-      img.style.removeProperty("max-width");
-    }
-  });
       lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
-  const todasImagens = trigger.querySelectorAll("img");
-  todasImagens.forEach(function(img) {
-    // Esconde tudo que NÃO for a imagem principal do card
-    if (!img.classList.contains("image-19-copy")) {
-      img.style.setProperty("display", "none", "important");
-      img.style.setProperty("visibility", "hidden", "important");
-      img.style.setProperty("width", "0", "important");
-      img.style.setProperty("height", "0", "important");
-      img.style.setProperty("position", "absolute", "important");
-      img.style.setProperty("opacity", "0", "important");
-    }
-  });
+        trigger.style.setProperty("width", "100%", "important");
+        trigger.style.setProperty("max-width", "1800px", "important");
 
-  // Força só a principal
-  const principal = trigger.querySelector(".image-19-copy");
-  if (principal) {
-    principal.style.setProperty("display", "block", "important");
-    principal.style.setProperty("width", "100%", "important");
-    principal.style.setProperty("height", "300px", "important");
-    principal.style.setProperty("object-fit", "contain", "important");
-    principal.style.setProperty("border-radius", "18px", "important");
-    principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
-    principal.style.setProperty("opacity", "1", "important");
-    principal.style.setProperty("position", "relative", "important");
+        const img = trigger.querySelector(".image-19-copy, .produto-img1");
+        if (img) {
+          img.style.setProperty("height", "620px", "important");
+          img.style.setProperty("min-height", "620px", "important");
+          img.style.setProperty("max-height", "620px", "important");
+          img.style.setProperty("object-fit", "cover", "important");
+          img.style.setProperty("width", "100%", "important");
+          img.style.setProperty("max-width", "1800px", "important");
+        }
+
+        trigger.querySelectorAll("img").forEach(function(other) {
+          if (other !== img) {
+            other.style.setProperty("display", "none", "important");
+            other.style.setProperty("visibility", "hidden", "important");
+            other.style.setProperty("width", "0", "important");
+            other.style.setProperty("height", "0", "important");
+            other.style.setProperty("position", "absolute", "important");
+          }
+        });
+      });
+    } else {
+      lista.style.setProperty("display", "grid", "important");
+      lista.style.setProperty("grid-template-columns", "repeat(3, minmax(240px, 1fr))", "important");
+      lista.style.setProperty("width", "100%", "important");
+      lista.style.setProperty("max-width", "1100px", "important");
+      lista.style.setProperty("margin", "0 auto", "important");
+      lista.style.setProperty("justify-content", "center", "important");
+      lista.style.setProperty("gap", "16px", "important");
+
+      lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
+        trigger.style.setProperty("width", "100%", "important");
+        trigger.style.setProperty("max-width", "280px", "important");
+
+        const img = trigger.querySelector(".image-19-copy");
+        if (img) {
+          img.style.removeProperty("height");
+          img.style.removeProperty("min-height");
+          img.style.removeProperty("max-height");
+          img.style.removeProperty("max-width");
+        }
+
+        trigger.querySelectorAll("img").forEach(function(other) {
+          if (!other.classList.contains("image-19-copy")) {
+            other.style.setProperty("display", "none", "important");
+            other.style.setProperty("visibility", "hidden", "important");
+            other.style.setProperty("width", "0", "important");
+            other.style.setProperty("height", "0", "important");
+            other.style.setProperty("position", "absolute", "important");
+            other.style.setProperty("opacity", "0", "important");
+          }
+        });
+
+        const principal = trigger.querySelector(".image-19-copy");
+        if (principal) {
+          principal.style.setProperty("display", "block", "important");
+          principal.style.setProperty("width", "100%", "important");
+          principal.style.setProperty("height", "300px", "important");
+          principal.style.setProperty("object-fit", "contain", "important");
+          principal.style.setProperty("border-radius", "18px", "important");
+          principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
+          principal.style.setProperty("opacity", "1", "important");
+          principal.style.setProperty("position", "relative", "important");
+        }
+      });
+    }
   }
-});
-}
-}
+
   let ajusteAgendado = false;
 
-function agendarAjusteProdutos() {
-  if (ajusteAgendado) return;
+  function agendarAjusteProdutos() {
+    if (ajusteAgendado) return;
+    ajusteAgendado = true;
+    requestAnimationFrame(function() {
+      ajusteAgendado = false;
+      ajustarEspacamentoProdutos();
+    });
+  }
 
-  ajusteAgendado = true;
+  ajustarEspacamentoProdutos();
 
-  requestAnimationFrame(function() {
-    ajusteAgendado = false;
-    ajustarEspacamentoProdutos();
+  document.addEventListener("change", function(e) {
+    if (e.target.id === "category-filter") {
+      agendarAjusteProdutos();
+    }
   });
-}
 
-ajustarEspacamentoProdutos();
+  document.addEventListener("click", function(e) {
+    if (e.target.closest(".home-produtos-container .w-dyn-item")) {
+      agendarAjusteProdutos();
+    }
+  }, true);
 
-document.addEventListener("change", function(e) {
-  if (e.target.id === "category-filter") {
-    agendarAjusteProdutos();
-  }
-});
-
-document.addEventListener("click", function(e) {
-  if (e.target.closest(".home-produtos-container .w-dyn-item")) {
-    agendarAjusteProdutos();
-  }
-}, true);
-
-window.addEventListener("resize", agendarAjusteProdutos);
-
+  window.addEventListener("resize", agendarAjusteProdutos);
 });
 }

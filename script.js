@@ -1005,52 +1005,68 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function ordenarProdutos(lista) {
-    if (!lista) return;
+  if (!lista) return;
 
-    const itens = Array.from(lista.children);
-    const novaOrdem = [...itens];
+  const itens = Array.from(lista.children);
+  const novaOrdem = [...itens];
 
-    Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
-      const categoriaNorm = normalizar(categoria);
+  console.log("=== INÍCIO ORDENAÇÃO ===");
+  console.log("Total de itens na lista:", itens.length);
 
-      const produtos = itens.filter(item => {
-        const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
-        return normalizar(categoriaItem) === categoriaNorm;
-      });
+  Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
+    const categoriaNorm = normalizar(categoria);
+    console.log(`\nTentando categoria: "${categoria}" → normalizada: "${categoriaNorm}"`);
 
-      if (produtos.length === 0) return;
-
-      const posicoes = itens
-        .map((item, indice) => {
-          const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
-          return normalizar(categoriaItem) === categoriaNorm ? indice : -1;
-        })
-        .filter(indice => indice !== -1);
-
-      const ordemNormalizada = ordem.map(nome => normalizar(nome));
-
-      const ordenados = produtos
-        .map((item, indice) => ({
-          item,
-          indice,
-          nome: normalizar(item.querySelector(".produto-nome-hidden")?.textContent || "")
-        }))
-        .sort((a, b) => {
-          const posA = ordemNormalizada.indexOf(a.nome);
-          const posB = ordemNormalizada.indexOf(b.nome);
-          return (posA === -1 ? 999 : posA) - (posB === -1 ? 999 : posB) || a.indice - b.indice;
-        });
-
-      posicoes.forEach((posicao, indice) => {
-        if (ordenados[indice]) {
-          novaOrdem[posicao] = ordenados[indice].item;
-        }
-      });
+    const produtos = itens.filter(item => {
+      const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
+      const catNorm = normalizar(categoriaItem);
+      const match = catNorm === categoriaNorm;
+      if (categoriaItem && Math.random() < 0.05) { // amostra pequena para não floodar
+        console.log(`  Item categoria lida: "${categoriaItem}" → norm: "${catNorm}" → match: ${match}`);
+      }
+      return match;
     });
 
-    lista.replaceChildren(...novaOrdem);
-  }
+    console.log(`  Produtos encontrados para "${categoria}":`, produtos.length);
 
+    if (produtos.length === 0) {
+      console.log(`  ⚠️ NENHUM produto encontrado para "${categoria}". Pulando.`);
+      return;
+    }
+
+    const posicoes = itens
+      .map((item, indice) => {
+        const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
+        return normalizar(categoriaItem) === categoriaNorm ? indice : -1;
+      })
+      .filter(indice => indice !== -1);
+
+    const ordemNormalizada = ordem.map(nome => normalizar(nome));
+
+    const ordenados = produtos
+      .map((item, indice) => ({
+        item,
+        indice,
+        nome: normalizar(item.querySelector(".produto-nome-hidden")?.textContent || "")
+      }))
+      .sort((a, b) => {
+        const posA = ordemNormalizada.indexOf(a.nome);
+        const posB = ordemNormalizada.indexOf(b.nome);
+        return (posA === -1 ? 999 : posA) - (posB === -1 ? 999 : posB) || a.indice - b.indice;
+      });
+
+    posicoes.forEach((posicao, indice) => {
+      if (ordenados[indice]) {
+        novaOrdem[posicao] = ordenados[indice].item;
+      }
+    });
+
+    console.log(`  ✅ Ordenação aplicada para "${categoria}"`);
+  });
+
+  lista.replaceChildren(...novaOrdem);
+  console.log("=== FIM ORDENAÇÃO ===");
+}
   function ajustarEspacamentoProdutos() {
     const lista = document.querySelector(".container-new-duplicado .produtos-list");
     if (!lista) return;

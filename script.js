@@ -1009,25 +1009,49 @@ document.addEventListener("DOMContentLoaded", function () {
     return cat.includes("sofa");
   }
 
-  function ordenarProdutos(lista) {
+ function ordenarProdutos(lista) {
   if (!lista) return;
 
-  const itens = Array.from(lista.children);
-  const novaOrdem = [...itens];
-
   Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
-    const posicoes = [];
-    const produtos = [];
+    const produtos = Array.from(lista.children).filter(item => {
+      const categoriaItem =
+        item.querySelector(".produto-categoria-dado")?.textContent || "";
 
-    itens.forEach((item, indice) => {
+      return normalizar(categoriaItem) === normalizar(categoria);
+    });
+
+    const ordemNormalizada = ordem.map(normalizar);
+
+    produtos.sort((a, b) => {
+      const nomeA = normalizar(
+        a.querySelector(".produto-nome-hidden")?.textContent || ""
+      );
+
+      const nomeB = normalizar(
+        b.querySelector(".produto-nome-hidden")?.textContent || ""
+      );
+
+      const posA = ordemNormalizada.indexOf(nomeA);
+      const posB = ordemNormalizada.indexOf(nomeB);
+
+      return (
+        (posA === -1 ? 999 : posA) -
+        (posB === -1 ? 999 : posB)
+      );
+    });
+
+    let indiceProduto = 0;
+
+    Array.from(lista.children).forEach(item => {
       const categoriaItem =
         item.querySelector(".produto-categoria-dado")?.textContent || "";
 
       if (normalizar(categoriaItem) === normalizar(categoria)) {
-        posicoes.push(indice);
-        produtos.push(item);
+        lista.insertBefore(produtos[indiceProduto++], item);
       }
     });
+  });
+}
 
     const ordemNormalizada = ordem.map(normalizar);
     console.table(

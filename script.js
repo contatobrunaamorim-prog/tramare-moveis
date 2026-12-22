@@ -271,12 +271,17 @@ if (imageWrapper) {
     const img1 = trigger.querySelector(".produto-img1");
     const img2 = trigger.querySelector(".produto-img2");
     const img3 = trigger.querySelector(".produto-img3");
-    const img4 = trigger.querySelector(".produto-img4");
+    const img4 = trigger.querySelector(".copy-produto-img4");
+    const img5 = trigger.querySelector(".copy-produto-img5");
+    const img6 = trigger.querySelector(".copy-produto-img6");
+    const img7 = trigger.querySelector(".copy-produto-img7");
+    const img8 = trigger.querySelector(".copy-produto-img8");
+    const img9 = trigger.querySelector(".copy-produto-img9");
 
     const nome = trigger.querySelector(".produto-nome-hidden");
     const descricao = trigger.querySelector(".produto-descricao-hidden");
 
-    [img1, img2, img3, img4].forEach(function(img) {
+   [img1, img2, img3, img4, img5, img6, img7, img8, img9].forEach(function(img) {
       if (!img) return;
 
       const src = img.currentSrc || img.src;

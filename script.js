@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const categoriaSelecionada = textoSelecionado();
 
   document.querySelectorAll(".categoria-capa-nome").forEach(function(nomeEl) {
-    if (nomeEl.textContent.trim().toLowerCase() === "ombrelones") {
+    if ["ombrelones", "poltronas"].includes(nomeEl.textContent.trim().toLowerCase())
       const card = nomeEl.closest(".w-dyn-item");
       if (card) {
         card.style.setProperty(
@@ -1322,8 +1322,8 @@ document.addEventListener("DOMContentLoaded", function () {
           principal.style.setProperty("min-width", "0", "important");
 
           if (isMobile) {
-            principal.style.setProperty("border-radius", "20px 20px 0 0", "important");
-            principal.style.setProperty("clip-path", "none", "important");
+            principal.style.setProperty("border-radius", "20px", "important");
+            principal.style.setProperty("clip-path", "inset(0 round 20px)", "important");
           } else {
             principal.style.setProperty("border-radius", "18px", "important");
             principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");

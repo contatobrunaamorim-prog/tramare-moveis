@@ -1106,7 +1106,16 @@ function ajustarEspacamentoProdutos() {
   const lista = document.querySelector(".container-new-duplicado .produtos-list");
   if (!lista) return;
 console.log("Categoria é Sofá?", isSofa());
-  ordenarProdutos(lista);
+  console.log("EXECUTANDO ORDENAÇÃO AUTOMÁTICA");
+
+ordenarProdutos(lista);
+
+console.log(
+  "RESULTADO DA ORDENAÇÃO:",
+  Array.from(lista.children)
+    .filter(item => normalizar(item.querySelector(".produto-categoria-dado")?.textContent) === "mesas")
+    .map(item => item.querySelector(".produto-nome-hidden")?.textContent.trim())
+);
 
   if (isSofa()) {
     // SOFÁ: 1 por linha

@@ -1290,18 +1290,28 @@ document.addEventListener("DOMContentLoaded", function () {
         trigger.style.setProperty("max-width", isMobile ? "100%" : "280px", "important");
         trigger.style.setProperty("min-width", "0", "important");
 
-        const img = trigger.querySelector(".image-19-copy");
-        if (img) {
-          img.style.removeProperty("height");
-          img.style.removeProperty("min-height");
-          img.style.removeProperty("max-height");
-          img.style.removeProperty("max-width");
-          img.style.setProperty("min-width", "0", "important");
-          img.style.setProperty("width", "100%", "important");
+        const principal = trigger.querySelector(".image-19-copy");
+        if (principal) {
+          principal.style.setProperty("display", "block", "important");
+          principal.style.setProperty("visibility", "visible", "important");
+          principal.style.setProperty("opacity", "1", "important");
+          principal.style.setProperty("width", "100%", "important");
+          principal.style.setProperty("height", "300px", "important");
+          principal.style.setProperty("min-width", "0", "important");
+          principal.style.setProperty("object-fit", "contain", "important");
+          principal.style.setProperty("position", "relative", "important");
+
+          if (isMobile) {
+            principal.style.setProperty("border-radius", "20px", "important");
+            principal.style.setProperty("clip-path", "inset(0 round 20px)", "important");
+          } else {
+            principal.style.setProperty("border-radius", "18px", "important");
+            principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
+          }
         }
 
         trigger.querySelectorAll("img").forEach(function(other) {
-          if (!other.classList.contains("image-19-copy")) {
+          if (other !== principal) {
             other.style.setProperty("display", "none", "important");
             other.style.setProperty("visibility", "hidden", "important");
             other.style.setProperty("width", "0", "important");
@@ -1311,17 +1321,14 @@ document.addEventListener("DOMContentLoaded", function () {
           }
         });
 
-        const principal = trigger.querySelector(".image-19-copy");
-        if (principal) {
-          principal.style.setProperty("display", "block", "important");
-          principal.style.setProperty("width", "100%", "important");
-          principal.style.setProperty("height", "300px", "important");
-          principal.style.setProperty("object-fit", "contain", "important");
-          principal.style.setProperty("border-radius", "18px", "important");
-          principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
-          principal.style.setProperty("opacity", "1", "important");
-          principal.style.setProperty("position", "relative", "important");
-          principal.style.setProperty("min-width", "0", "important");
+        if (isMobile) {
+          const info = trigger.querySelector(".produto-card-info");
+          if (info) {
+            info.style.setProperty("border-radius", "0 0 20px 20px", "important");
+            info.style.setProperty("overflow", "hidden", "important");
+          }
+          trigger.style.setProperty("border-radius", "20px", "important");
+          trigger.style.setProperty("overflow", "hidden", "important");
         }
       });
     }

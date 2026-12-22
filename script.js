@@ -391,9 +391,22 @@ if (modalCores) {
     const isEspreguicadeiras = normalizarCategoria(
   categoriaEl ? categoriaEl.textContent : ""
 ) === "espreguicadeiras";
+    
     const isOmbrelones = normalizarCategoria(
   categoriaEl ? categoriaEl.textContent : ""
 ) === "ombrelones";
+    
+    const isMesas = normalizarCategoria(
+  categoriaEl ? categoriaEl.textContent : ""
+) === "mesas";
+
+    const isPoltronas = normalizarCategoria(
+  categoriaEl ? categoriaEl.textContent : ""
+) === "poltronas";
+
+    const isSofas = normalizarCategoria(
+  categoriaEl ? categoriaEl.textContent : ""
+) === "sofas";
 
     const cidadesBalancos = [
       {
@@ -569,6 +582,146 @@ if (modalCores) {
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/0d19a710-c1a5-4931-b33a-3b64ec2cc1b4"
   }
 ];
+
+    const cidadesMesas = [
+  {
+    nome: "Umuarama",
+    link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/bef8d762-7356-45f8-bf62-9867e7fb1a9d"
+  },
+  {
+    nome: "Cascavel",
+    link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/c71a363b-1655-4064-b126-54511164755b"
+  },
+  {
+    nome: "Francisco Beltrão",
+    link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44ef-a7d0-6df8bb2da38c/6528ebae-1307-4118-a1ea-adf97c1211ed"
+  },
+  {
+    nome: "Foz",
+    link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70a282-47be973b5641/31c15654-85df-4b40-9981-a551c894daee"
+  },
+  {
+    nome: "Maringá",
+    link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/72ae0666-f77e-4dfd-9012-a1dd6594043e"
+  },
+  {
+    nome: "Chapecó",
+    link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25b74c3b7da880/7a613814-c7df-4935-8acf-3523bd122294"
+  },
+  {
+    nome: "Campo Grande",
+    link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/db3f23dc-1b01-4d06-acaa-96ae2f938344"
+  },
+  {
+    nome: "Dourados",
+    link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/b2ae482d-4230-4230-a241-89d915b44c6b"
+  }
+];
+
+    const cidadesPoltronas = [
+  {
+    nome: "Umuarama",
+    link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/22ae8058-2de2-40c8-a528-bfcabf3375dd"
+  },
+  {
+    nome: "Cascavel",
+    link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/cf22f27e-e4c8-49b2-8a11-03fbbf3c5195"
+  },
+  {
+    nome: "Francisco Beltrão",
+    link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/a321e359-946b-4540-a51b-1ec0373e0476"
+  },
+  {
+    nome: "Foz",
+    link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/a967da1f-618b-4c74-8eab-a52b14ac553e"
+  },
+  {
+    nome: "Maringá",
+    link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/ccd31fb7-0a5d-4074-8edc-2fd70b6ade61"
+  },
+  {
+    nome: "Chapecó",
+    link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25b74c3b7da880/1c2f2d2d-4ac9-4b96-80b3-a0f51b07bc1f"
+  },
+  {
+    nome: "Campo Grande",
+    link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/b51c6de5-82f6-4ecc-8c0b-49ca6154ead5"
+  },
+  {
+    nome: "Dourados",
+    link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/09ac1a05-1d7f-40ff-a2d3-0313282620bc"
+  }
+];
+
+    const cidadesSofas = [
+  {
+    nome: "Umuarama",
+    link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/b2708f19-7634-434b-84de-75b8b690b6c5"
+  },
+  {
+    nome: "Cascavel",
+    link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/de9334ba-f41e-4687-b911-95ee4cea7ebf"
+  },
+  {
+    nome: "Francisco Beltrão",
+    link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/26c2bff1-5b80-4b4a-adc5-cd26862cd023"
+  },
+  {
+    nome: "Foz",
+    link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/6390a214-7b4e-4cfb-b37d-1f898ba76485"
+  },
+  {
+    nome: "Maringá",
+    link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/7b6f0089-9b38-47b2-994a-ba5ba7e090a6"
+  },
+  {
+    nome: "Chapecó",
+    link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/f7f28f1b-3c35-44bc-8eca-dcf0e425cbd7"
+  },
+  {
+    nome: "Campo Grande",
+    link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/9bd17a98-4c1d-4210-99c7-82c677d2457d"
+  },
+  {
+    nome: "Dourados",
+    link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/d823b91d-5952-40aa-804c-b888f1f169a5"
+  }
+];
+
+    const cidadesOmbrelones = [
+  {
+    nome: "Umuarama",
+    link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/524efaf0-4060-4336-84fb-0277676c8991"
+  },
+  {
+    nome: "Cascavel",
+    link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31b228-20fe1edcf525/0192bac9-b107-431e-92f3-bd4d084f5453"
+  },
+  {
+    nome: "Francisco Beltrão",
+    link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/3ef5378d-3435-4e33-a583-2b207e435c8f"
+  },
+  {
+    nome: "Foz",
+    link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/ed543a97-7651-491d-8cd4-f6c2a73849d1"
+  },
+  {
+    nome: "Maringá",
+    link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/6744cf45-2747-4380-952c-070423ec1381"
+  },
+  {
+    nome: "Chapecó",
+    link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/a6eb3978-10e0-4dff-ae16-5bf5e4f3d1fe"
+  },
+  {
+    nome: "Campo Grande",
+    link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/78d39465-0ae2-4bfb-abc4-2d1529c6d013"
+  },
+  {
+    nome: "Dourados",
+    link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/bae8a5bb-ee1f-4399-bc2f-bd0016b9ed97"
+  }
+];
     
     modalCores.innerHTML = "";
 
@@ -591,7 +744,7 @@ if (modalCores) {
       modalCores.appendChild(lista);
     }
 
-if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras) {
+if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isMesas || isPoltronas || isSofas || isOmbrelones) {
   const componente = document.createElement("div");
   componente.className = "whatsapp-lojas-componente";
   componente.style.setProperty("width", "230px", "important");
@@ -631,15 +784,23 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   menu.style.setProperty("max-width", "230px", "important");
   menu.style.setProperty("top", "42px", "important");
 
-  const cidadesAtuais = isEspreguicadeiras
-  ? cidadesEspreguicadeiras
-  : isChaises
-    ? cidadesChaises
-    : isCadeiras
-      ? cidadesCadeiras
-      : isBanquetas
-        ? cidadesBanquetas
-        : cidadesBalancos;
+ const cidadesAtuais = isOmbrelones
+  ? cidadesOmbrelones
+  : isSofas
+    ? cidadesSofas
+    : isPoltronas
+      ? cidadesPoltronas
+      : isMesas
+        ? cidadesMesas
+        : isEspreguicadeiras
+          ? cidadesEspreguicadeiras
+          : isChaises
+            ? cidadesChaises
+            : isCadeiras
+              ? cidadesCadeiras
+              : isBanquetas
+                ? cidadesBanquetas
+                : cidadesBalancos;
   cidadesAtuais.forEach(cidade => {
     const link = document.createElement("a");
     link.className = "whatsapp-loja";

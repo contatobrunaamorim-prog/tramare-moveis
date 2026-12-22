@@ -431,315 +431,315 @@ if (modalCores) {
 
     const cidadesBalancos = [
       {
-        nome: "Umuarama",
+        nome: "Umuarama/PR",
         link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3-aac5-4917923cce24/1c41dda7-2365-478f-9f82-4f9415aa3542"
       },
       {
-        nome: "Cascavel",
+        nome: "Cascavel/PR",
         link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/5355f70a-ca76-4791-9429-a140fed57f99"
       },
       {
-        nome: "Francisco Beltrão",
+        nome: "Francisco Beltrão/PR",
         link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44ef-a7d0-6df8bb2da38c/2ee849ea-b05a-4e1c-879f-0c78c1d26bcd"
       },
       {
-        nome: "Foz",
+        nome: "Foz do Iguaçu/PR",
         link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/b1189000-d587-4fb1-8af8-5463cdc3ea87"
       },
       {
-        nome: "Maringá",
+        nome: "Maringá/PR",
         link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/b5a5637f-0e92-477b-a759-ec1701480049"
       },
       {
-        nome: "Chapecó",
+        nome: "Chapecó/SC",
         link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/a405815f-5265-4db3-8cbc-ced165b93b5d"
       },
       {
-        nome: "Campo Grande",
+        nome: "Campo Grande/MS",
         link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972e-bcad8cea60ad/f934b53c-6fdb-4c86-9ea1-457c9b8abbb6"
       },
       {
-        nome: "Dourados",
+        nome: "Dourados/MS",
         link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/f39bb82d-454c-4635-8233-a13ffc788f1b"
       }
     ];
 
     const cidadesBanquetas = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/c56acdca-e18e-4372-a8af-c2fb91b9ba44"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31b228-20fe1edcf525/29a88eca-f5fb-45d7-946f-17f54fa39c0a"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/013925f6-a79d-4d54-a95b-3c8dab5deb16"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70a282-47be973b5641/4acf508a-3a16-444a-8d9b-8397644e4183"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/4d7f86dc-c8cb-46d4-92a9-e7b2774f0e3e"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25b74c3b7da880/8efbb347-000a-420b-9f51-3accdabbf3cd"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/d971180f-3c97-46d6-84c7-2f241da68bac"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/3c36548d-d5fa-412c-8729-14679a88827f"
   }
 ];
 
     const cidadesCadeiras = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3-aac5-4917923cce24/d2d37b6f-f06b-4a64-bd0c-c3198e322dfb"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/88f5cfab-3d2a-4803-a7b8-bd7ecd60585b"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44ef-a7d0-6df8bb2da38c/61e12433-eab8-4c6f-96a8-5deef5f8d066"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu-PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/0a886911-3e62-4409-88b1-22c53154cabf"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/169519a5-1d45-4575-91bf-087974513de4"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/ba57b9e3-1b41-4705-941a-d3beeacabd03"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/15f63837-f7fe-4910-8e02-0d9743af8b70"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/284a16e9-7df5-4cf0-a290-46500f199666"
   }
 ];
 
     const cidadesChaises = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/a4c0ceaf-065f-4d6b-bb58-bfdbd4b29d71"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31b228-20fe1edcf525/14ddb9d8-9f06-4790-a1b6-e12414933335"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/7bb8b366-92a5-4fa0-a4c6-2a98cb47f5c0"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70a282-47be973b5641/27e2477c-ba52-4819-8769-f15d89a2c579"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/d4515c9b-bbc2-4b4d-bc31-5a6d10e76c38"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25b74c3b7da880/4bc3f567-2d67-47f8-93eb-f0330d803c38"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/b53abb99-0a39-4904-8c58-3340d5f5172a"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/ed4f46bf-d694-4ccf-a7a7-4f02067ac99a"
   }
 ];
 
     const cidadesEspreguicadeiras = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/6f4f4c11-7b19-4515-8ccf-25cb237d7d66"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/ee3d2715-5666-48dd-a5d9-cb40bd8db594"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/96857e94-ba69-4488-ab59-2ec4860e52a4"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70a282-47be973b5641/78fd6e2d-382d-4ba0-a1b3-e8e6eaeccae5"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/91bee0be-2a23-4098-a081-dd0ccdb149f0"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/ede8dd6f-232f-4cec-9316-53c5cb5b0eb6"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/73e91e74-bbdc-4e9c-a377-68e665ac85d0"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/0d19a710-c1a5-4931-b33a-3b64ec2cc1b4"
   }
 ];
 
     const cidadesMesas = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/bef8d762-7356-45f8-bf62-9867e7fb1a9d"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/c71a363b-1655-4064-b126-54511164755b"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44ef-a7d0-6df8bb2da38c/6528ebae-1307-4118-a1ea-adf97c1211ed"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70a282-47be973b5641/31c15654-85df-4b40-9981-a551c894daee"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/72ae0666-f77e-4dfd-9012-a1dd6594043e"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25b74c3b7da880/7a613814-c7df-4935-8acf-3523bd122294"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/db3f23dc-1b01-4d06-acaa-96ae2f938344"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/b2ae482d-4230-4230-a241-89d915b44c6b"
   }
 ];
 
     const cidadesPoltronas = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/22ae8058-2de2-40c8-a528-bfcabf3375dd"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/cf22f27e-e4c8-49b2-8a11-03fbbf3c5195"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/a321e359-946b-4540-a51b-1ec0373e0476"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/a967da1f-618b-4c74-8eab-a52b14ac553e"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/ccd31fb7-0a5d-4074-8edc-2fd70b6ade61"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25b74c3b7da880/1c2f2d2d-4ac9-4b96-80b3-a0f51b07bc1f"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/b51c6de5-82f6-4ecc-8c0b-49ca6154ead5"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/09ac1a05-1d7f-40ff-a2d3-0313282620bc"
   }
 ];
 
     const cidadesSofas = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/b2708f19-7634-434b-84de-75b8b690b6c5"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31-b228-20fe1edcf525/de9334ba-f41e-4687-b911-95ee4cea7ebf"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/26c2bff1-5b80-4b4a-adc5-cd26862cd023"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/6390a214-7b4e-4cfb-b37d-1f898ba76485"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/7b6f0089-9b38-47b2-994a-ba5ba7e090a6"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/f7f28f1b-3c35-44bc-8eca-dcf0e425cbd7"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/9bd17a98-4c1d-4210-99c7-82c677d2457d"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174-b00f-11d8c2e75ca5/d823b91d-5952-40aa-804c-b888f1f169a5"
   }
 ];
 
     const cidadesOmbrelones = [
   {
-    nome: "Umuarama",
+    nome: "Umuarama/PR",
     link: "https://tintim.link/whatsapp/d85c80ff-7a9b-44c3aac5-4917923cce24/524efaf0-4060-4336-84fb-0277676c8991"
   },
   {
-    nome: "Cascavel",
+    nome: "Cascavel/PR",
     link: "https://tintim.link/whatsapp/92559ef8-5bc0-4c31b228-20fe1edcf525/0192bac9-b107-431e-92f3-bd4d084f5453"
   },
   {
-    nome: "Francisco Beltrão",
+    nome: "Francisco Beltrão/PR",
     link: "https://tintim.link/whatsapp/5f5e30e6-cbce-44efa7d0-6df8bb2da38c/3ef5378d-3435-4e33-a583-2b207e435c8f"
   },
   {
-    nome: "Foz",
+    nome: "Foz do Iguaçu/PR",
     link: "https://tintim.link/whatsapp/f087f17d-95a9-4f70-a282-47be973b5641/ed543a97-7651-491d-8cd4-f6c2a73849d1"
   },
   {
-    nome: "Maringá",
+    nome: "Maringá/PR",
     link: "https://tintim.link/whatsapp/816cf797-95e3-4da2-adbd-0e2798af1c0d/6744cf45-2747-4380-952c-070423ec1381"
   },
   {
-    nome: "Chapecó",
+    nome: "Chapecó/SC",
     link: "https://tintim.link/whatsapp/3dc8679a-4f0d-43b7-9a25-b74c3b7da880/a6eb3978-10e0-4dff-ae16-5bf5e4f3d1fe"
   },
   {
-    nome: "Campo Grande",
+    nome: "Campo Grande/MS",
     link: "https://tintim.link/whatsapp/ca9f86d7-0036-45cf-972ebcad8cea60ad/78d39465-0ae2-4bfb-abc4-2d1529c6d013"
   },
   {
-    nome: "Dourados",
+    nome: "Dourados/MS",
     link: "https://tintim.link/whatsapp/d7f86b64-51ea-4174b00f-11d8c2e75ca5/bae8a5bb-ee1f-4399-bc2f-bd0016b9ed97"
   }
 ];
@@ -1317,11 +1317,27 @@ document.addEventListener("DOMContentLoaded", function () {
           principal.style.setProperty("width", "100%", "important");
           principal.style.setProperty("height", "300px", "important");
           principal.style.setProperty("object-fit", "contain", "important");
-          principal.style.setProperty("border-radius", "18px", "important");
-          principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
           principal.style.setProperty("opacity", "1", "important");
           principal.style.setProperty("position", "relative", "important");
           principal.style.setProperty("min-width", "0", "important");
+
+          if (isMobile) {
+            principal.style.setProperty("border-radius", "20px 20px 0 0", "important");
+            principal.style.setProperty("clip-path", "none", "important");
+          } else {
+            principal.style.setProperty("border-radius", "18px", "important");
+            principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
+          }
+        }
+
+        if (isMobile) {
+          const info = trigger.querySelector(".produto-card-info");
+          if (info) {
+            info.style.setProperty("border-radius", "0 0 20px 20px", "important");
+            info.style.setProperty("overflow", "hidden", "important");
+          }
+          trigger.style.setProperty("border-radius", "20px", "important");
+          trigger.style.setProperty("overflow", "hidden", "important");
         }
       });
     }

@@ -53,22 +53,23 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function aplicarFiltro() {
-  ocultarCapaOmbrelones();
-    const valor = textoSelecionado();
-    const isTodas = valor === "todas";
-    console.log("Categoria selecionada:", valor);
+    function ocultarCapaOmbrelones() {
+    const categoriaSelecionada = textoSelecionado();
 
-    const produtosList =
-      produtosContainer.querySelector(".produtos-list");
-
-    const itens =
-      produtosContainer.querySelectorAll(".w-dyn-item");
-    console.log("Total de produtos:", itens.length);
-console.log("Categorias encontradas:", 
-  [...itens].map(item => 
-    item.querySelector(".produto-categoria-dado")?.textContent.trim()
-  )
-);
+    document.querySelectorAll(".categoria-capa-nome").forEach(function(nomeEl) {
+      const nome = nomeEl.textContent.trim().toLowerCase();
+      if (nome === "ombrelones" || nome === "poltronas") {
+        const card = nomeEl.closest(".w-dyn-item");
+        if (card) {
+          card.style.setProperty(
+            "display",
+            categoriaSelecionada === "ombrelones" ? "none" : "",
+            "important"
+          );
+        }
+      }
+    });
+  }
 
     if (isTodas) {
       homeContainer.style.setProperty("display", "block", "important");

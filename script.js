@@ -1271,17 +1271,24 @@ document.addEventListener("DOMContentLoaded", function () {
         });
       });
     } else {
+      const isMobile = window.innerWidth <= 768;
+
       lista.style.setProperty("display", "grid", "important");
-      lista.style.setProperty("grid-template-columns", "repeat(3, minmax(240px, 1fr))", "important");
+      lista.style.setProperty(
+        "grid-template-columns",
+        isMobile ? "minmax(0, 1fr)" : "repeat(3, minmax(0, 1fr))",
+        "important"
+      );
       lista.style.setProperty("width", "100%", "important");
-      lista.style.setProperty("max-width", "1100px", "important");
+      lista.style.setProperty("max-width", isMobile ? "100%" : "1100px", "important");
       lista.style.setProperty("margin", "0 auto", "important");
       lista.style.setProperty("justify-content", "center", "important");
-      lista.style.setProperty("gap", "16px", "important");
+      lista.style.setProperty("gap", isMobile ? "24px" : "16px", "important");
 
       lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
         trigger.style.setProperty("width", "100%", "important");
-        trigger.style.setProperty("max-width", "280px", "important");
+        trigger.style.setProperty("max-width", isMobile ? "100%" : "280px", "important");
+        trigger.style.setProperty("min-width", "0", "important");
 
         const img = trigger.querySelector(".image-19-copy");
         if (img) {
@@ -1289,6 +1296,8 @@ document.addEventListener("DOMContentLoaded", function () {
           img.style.removeProperty("min-height");
           img.style.removeProperty("max-height");
           img.style.removeProperty("max-width");
+          img.style.setProperty("min-width", "0", "important");
+          img.style.setProperty("width", "100%", "important");
         }
 
         trigger.querySelectorAll("img").forEach(function(other) {
@@ -1312,6 +1321,7 @@ document.addEventListener("DOMContentLoaded", function () {
           principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
           principal.style.setProperty("opacity", "1", "important");
           principal.style.setProperty("position", "relative", "important");
+          principal.style.setProperty("min-width", "0", "important");
         }
       });
     }

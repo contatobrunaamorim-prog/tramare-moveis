@@ -11,6 +11,22 @@ document.addEventListener("DOMContentLoaded", function () {
   const produtosContainer = document.querySelector(".container-new-duplicado");
   const left = document.querySelector(".arrow.left");
   const right = document.querySelector(".arrow.right");
+  function ocultarCapaOmbrelones() {
+  const categoriaSelecionada = textoSelecionado();
+
+  document.querySelectorAll(".categoria-capa-nome").forEach(function(nomeEl) {
+    if (nomeEl.textContent.trim().toLowerCase() === "ombrelones") {
+      const card = nomeEl.closest(".w-dyn-item");
+      if (card) {
+        card.style.setProperty(
+          "display",
+          categoriaSelecionada === "ombrelones" ? "none" : "",
+          "important"
+        );
+      }
+    }
+  });
+}
 
   if (!filter || !homeContainer || !produtosContainer) return;
 
@@ -37,7 +53,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function aplicarFiltro() {
-
+  ocultarCapaOmbrelones();
     const valor = textoSelecionado();
     const isTodas = valor === "todas";
     console.log("Categoria selecionada:", valor);
@@ -179,7 +195,7 @@ window.addEventListener("load", function () {
 // ===== SCRIPT ORIGINAL 4 =====
 {
 document.addEventListener("DOMContentLoaded", function () {
-
+  
   const modal = document.querySelector(".product-modal");
   const closeBtn = document.querySelector(".close-modal");
   const modalImg = document.querySelector(".modal-image");

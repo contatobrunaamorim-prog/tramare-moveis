@@ -11,16 +11,19 @@ document.addEventListener("DOMContentLoaded", function () {
   const produtosContainer = document.querySelector(".container-new-duplicado");
   const left = document.querySelector(".arrow.left");
   const right = document.querySelector(".arrow.right");
-  function ocultarCapaOmbrelones() {
+  function ocultarCapasCategorias() {
   const categoriaSelecionada = textoSelecionado();
 
   document.querySelectorAll(".categoria-capa-nome").forEach(function(nomeEl) {
-    if ["ombrelones", "poltronas"].includes(nomeEl.textContent.trim().toLowerCase())
+    const nome = normalizar(nomeEl.textContent);
+
+    if (["ombrelones", "poltronas"].includes(nome)) {
       const card = nomeEl.closest(".w-dyn-item");
+
       if (card) {
         card.style.setProperty(
           "display",
-          categoriaSelecionada === "ombrelones" ? "none" : "",
+          categoriaSelecionada === nome ? "none" : "",
           "important"
         );
       }
@@ -53,23 +56,18 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function aplicarFiltro() {
-    function ocultarCapaOmbrelones() {
-    const categoriaSelecionada = textoSelecionado();
+    const valor = textoSelecionado();
+    const isTodas = valor === "todas";
 
-    document.querySelectorAll(".categoria-capa-nome").forEach(function(nomeEl) {
-      const nome = nomeEl.textContent.trim().toLowerCase();
-      if (nome === "ombrelones" || nome === "poltronas") {
-        const card = nomeEl.closest(".w-dyn-item");
-        if (card) {
-          card.style.setProperty(
-            "display",
-            categoriaSelecionada === "ombrelones" ? "none" : "",
-            "important"
-          );
-        }
-      }
-    });
-  }
+    const produtosList = produtosContainer.querySelector(".produtos-list");
+
+    const itens = produtosList
+      ? Array.from(produtosList.querySelectorAll(".w-dyn-item"))
+      : [];
+
+    ocultarCapasCategorias();
+
+    
 
     if (isTodas) {
       homeContainer.style.setProperty("display", "block", "important");

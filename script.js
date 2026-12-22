@@ -929,6 +929,7 @@ document.addEventListener("DOMContentLoaded", function () {
     "CHAISE VIVARE",
     "CHAISE ARACAJU",
     "CHAISE FORTALEZA",
+    "CHAISE LIVE",
     "CHAISE STILO"
   ],
 

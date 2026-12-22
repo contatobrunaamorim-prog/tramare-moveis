@@ -755,6 +755,7 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
 
   function aplicarSofa() {
     const sofa = isSofa();
+    
     document.body.classList.toggle("categoria-sofa", sofa);
 
     const lista = document.querySelector(".container-new-duplicado .produtos-list");
@@ -883,7 +884,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 }
 
-// ===== SCRIPT 7 CORRIGIDO =====
+// ===== SCRIPT 7 CORRIGIDO (singular/plural) =====
 {
 document.addEventListener("DOMContentLoaded", function () {
   const ordemCategorias = {
@@ -992,7 +993,8 @@ document.addEventListener("DOMContentLoaded", function () {
       .trim()
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
-      .replace(/\s+/g, " ");
+      .replace(/\s+/g, " ")
+      .replace(/s$/, ""); // trata singular e plural
   }
 
   function isSofa() {
@@ -1009,9 +1011,11 @@ document.addEventListener("DOMContentLoaded", function () {
     const novaOrdem = [...itens];
 
     Object.entries(ordemCategorias).forEach(([categoria, ordem]) => {
+      const categoriaNorm = normalizar(categoria);
+
       const produtos = itens.filter(item => {
         const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
-        return normalizar(categoriaItem) === normalizar(categoria);
+        return normalizar(categoriaItem) === categoriaNorm;
       });
 
       if (produtos.length === 0) return;
@@ -1019,7 +1023,7 @@ document.addEventListener("DOMContentLoaded", function () {
       const posicoes = itens
         .map((item, indice) => {
           const categoriaItem = item.querySelector(".produto-categoria-dado")?.textContent || "";
-          return normalizar(categoriaItem) === normalizar(categoria) ? indice : -1;
+          return normalizar(categoriaItem) === categoriaNorm ? indice : -1;
         })
         .filter(indice => indice !== -1);
 

@@ -391,6 +391,9 @@ if (modalCores) {
     const isEspreguicadeiras = normalizarCategoria(
   categoriaEl ? categoriaEl.textContent : ""
 ) === "espreguicadeiras";
+    const isOmbrelones = normalizarCategoria(
+  categoriaEl ? categoriaEl.textContent : ""
+) === "ombrelones";
 
     const cidadesBalancos = [
       {

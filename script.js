@@ -946,6 +946,7 @@ document.addEventListener("DOMContentLoaded", function () {
     "MESA JOY",
     "MESA TULUM",
     "MESA GARDENA",
+    "MESA GARDENA",
     "MESA GUARAPÓ",
     "MESA TREVISO",
     "MESA PRISMA",

@@ -877,7 +877,6 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   e.stopPropagation();
 
   const aberto = componente.classList.toggle("aberto");
-
   botao.setAttribute("aria-expanded", aberto ? "true" : "false");
 
   if (aberto) {
@@ -891,39 +890,33 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
       const espacoAbaixo = areaRect.bottom - botaoRect.bottom;
 
       if (espacoAbaixo >= alturaMenu || espacoAbaixo >= espacoAcima) {
-  menu.style.setProperty("top", "42px", "important");
-  menu.style.setProperty("bottom", "auto", "important");
-} else {
-  menu.style.setProperty("top", "auto", "important");
-  menu.style.setProperty("bottom", "42px", "important");
-}
+        menu.style.setProperty("top", "42px", "important");
+        menu.style.setProperty("bottom", "auto", "important");
+      } else {
+        menu.style.setProperty("top", "auto", "important");
+        menu.style.setProperty("bottom", "42px", "important");
+      }
+    });
+  }
 });
 
-  menu.addEventListener("click", function(e) {
-    e.stopPropagation();
-  });
+menu.addEventListener("click", function(e) {
+  e.stopPropagation();
+});
 
-  componente.appendChild(botao);
-  componente.appendChild(menu);
-  modalCores.appendChild(componente);
+componente.appendChild(botao);
+componente.appendChild(menu);
+modalCores.appendChild(componente);
 
+if (
+  isBalancos || isBanquetas || isCadeiras || isChaises ||
+  isEspreguicadeiras || isOmbrelones || isMesas ||
+  isPoltronas || isSofas
+) {
+  modalCores.style.setProperty("display", "flex", "important");
+  modalCores.style.setProperty("flex-direction", "column", "important");
 } else {
-  const botaoWhatsApp = document.createElement("a");
-  botaoWhatsApp.className = "whatsapp-modal-botao";
-  botaoWhatsApp.href = "COLE_AQUI_O_LINK_DO_WHATSAPP";
-  botaoWhatsApp.target = "_blank";
-  botaoWhatsApp.rel = "noopener noreferrer";
-  botaoWhatsApp.innerHTML = `
-    <span>Converse no WhatsApp</span>
-  `;
-  modalCores.appendChild(botaoWhatsApp);
-}
-
-    if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isOmbrelones) {
-  modalCores.style.display = "flex";
-  modalCores.style.flexDirection = "column";
-} else {
-  modalCores.style.display = "none";
+  modalCores.style.setProperty("display", "none", "important");
 }
   }
 

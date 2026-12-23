@@ -891,17 +891,16 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
       const espacoAbaixo = areaRect.bottom - botaoRect.bottom;
 
       if (espacoAbaixo >= alturaMenu || espacoAbaixo >= espacoAcima) {
-        menu.style.setProperty("top", "42px", "important");
-        menu.style.setProperty("bottom", "auto", "important");
-      } else {
-        menu.style.setProperty("top", "auto", "important");
-        menu.style.setProperty("bottom", "42px", "important");
-      }
-    });
-  } else {
-    menu.style.setProperty("top", "42px", "important");
-    menu.style.setProperty("bottom", "auto", "important");
-  }
+  menu.style.setProperty("top", "42px", "important");
+  menu.style.setProperty("bottom", "auto", "important");
+  menu.style.setProperty("left", "0", "important");
+  menu.style.setProperty("right", "auto", "important");
+} else {
+  menu.style.setProperty("top", "auto", "important");
+  menu.style.setProperty("bottom", "42px", "important");
+  menu.style.setProperty("left", "0", "important");
+  menu.style.setProperty("right", "auto", "important");
+}
 });
 
   menu.addEventListener("click", function(e) {

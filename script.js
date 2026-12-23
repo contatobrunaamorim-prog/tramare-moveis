@@ -55,27 +55,68 @@ document.addEventListener("DOMContentLoaded", function () {
       });
   }
 
-function aplicarFiltro() {
-  const categoriaSelecionada = filter.value.trim();
+  function aplicarFiltro() {
+    const valor = textoSelecionado();
+    const isTodas = valor === "todas";
 
-  const itens = lista.querySelectorAll(".w-dyn-item");
+    const produtosList = produtosContainer.querySelector(".produtos-list");
 
-  itens.forEach(item => {
-    const categoria = item
-      .querySelector(".produto-categoria-dado")
-      ?.textContent.trim();
+    const itens = produtosList
+      ? Array.from(produtosList.querySelectorAll(".w-dyn-item"))
+      : [];
 
-    const mostrar =
-      !categoriaSelecionada ||
-      categoria === categoriaSelecionada;
+    ocultarCapasCategorias();
 
-    item.style.setProperty(
-      "display",
-      mostrar ? "" : "none",
-      "important"
-    );
-  });
-}
+    
+
+    if (isTodas) {
+      homeContainer.style.setProperty("display", "block", "important");
+      produtosContainer.style.setProperty("display", "none", "important");
+      if (left) left.style.display = "flex";
+      if (right) right.style.display = "flex";
+      resetScroll();
+      return;
+    }
+
+    let encontrou = false;
+
+    itens.forEach(function(item) {
+      const categoriaEl = item.querySelector(".produto-categoria-dado");
+
+      if (!categoriaEl) {
+        item.style.setProperty("display", "none", "important");
+        return;
+      }
+
+      const categoria = normalizar(categoriaEl.textContent);
+
+      if (categoria === valor) {
+        item.style.removeProperty("display");
+        encontrou = true;
+      } else {
+        item.style.setProperty("display", "none", "important");
+      }
+    });
+
+    if (encontrou) {
+      homeContainer.style.setProperty("display", "none", "important");
+      produtosContainer.style.setProperty("display", "block", "important");
+      if (produtosList) {
+        produtosList.style.removeProperty("display");
+        produtosList.style.removeProperty("width");
+      }
+    } else {
+      homeContainer.style.setProperty("display", "none", "important");
+      produtosContainer.style.setProperty("display", "block", "important");
+    }
+
+    if (left) left.style.display = "none";
+    if (right) right.style.display = "none";
+
+    resetScroll();
+  }
+
+  function aplicarFiltroComDelay() {
     aplicarFiltro();
     setTimeout(aplicarFiltro, 100);
     setTimeout(aplicarFiltro, 300);
@@ -765,16 +806,16 @@ if (modalCores) {
 
 if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isMesas || isPoltronas || isSofas || isOmbrelones) {
   const componente = document.createElement("div");
-componente.className = "whatsapp-lojas-componente";
-componente.style.setProperty("width", "fit-content", "important");
-componente.style.setProperty("max-width", "100%", "important");
+  componente.className = "whatsapp-lojas-componente";
+  componente.style.setProperty("width", "230px", "important");
+componente.style.setProperty("max-width", "230px", "important");
 componente.style.setProperty("margin", "0", "important");
 componente.style.setProperty("align-self", "flex-start", "important");
   
   const botao = document.createElement("button");
   botao.type = "button";
   botao.className = "whatsapp-lojas-botao whatsapp-modal-botao";
-  botao.style.setProperty("width", "100%", "important");
+  botao.style.setProperty("width", "230px", "important");
   botao.style.setProperty("height", "42px", "important");
   botao.style.setProperty("min-height", "42px", "important");
   botao.style.setProperty("font-size", "15px", "important");
@@ -798,10 +839,9 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
 
   const menu = document.createElement("div");
   menu.className = "whatsapp-lojas-menu";
-  menu.style.setProperty("width", "100%", "important");
-  menu.style.setProperty("min-width", "100%", "important");
-  menu.style.setProperty("max-width", "100%", "important");
-  menu.style.setProperty("box-sizing", "border-box", "important");
+  menu.style.setProperty("width", "230px", "important");
+  menu.style.setProperty("min-width", "230px", "important");
+  menu.style.setProperty("max-width", "230px", "important");
   menu.style.setProperty("top", "42px", "important");
 
  const cidadesAtuais = isOmbrelones
@@ -832,50 +872,39 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   });
 
   botao.addEventListener("click", function(e) {
-  e.preventDefault();
-  e.stopPropagation();
+    e.preventDefault();
+    e.stopPropagation();
 
-  const aberto = componente.classList.toggle("aberto");
-  botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+    const aberto = componente.classList.toggle("aberto");
 
-  if (aberto) {
-    requestAnimationFrame(() => {
-      const area = componente.closest(".modal-info") || modal;
-      const areaRect = area.getBoundingClientRect();
-      const botaoRect = botao.getBoundingClientRect();
-      const alturaMenu = menu.scrollHeight;
+    botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+  });
 
-      const espacoAcima = botaoRect.top - areaRect.top;
-      const espacoAbaixo = areaRect.bottom - botaoRect.bottom;
+  menu.addEventListener("click", function(e) {
+    e.stopPropagation();
+  });
 
-      if (espacoAbaixo >= alturaMenu || espacoAbaixo >= espacoAcima) {
-        menu.style.setProperty("top", "42px", "important");
-        menu.style.setProperty("bottom", "auto", "important");
-      } else {
-        menu.style.setProperty("top", "auto", "important");
-        menu.style.setProperty("bottom", "42px", "important");
-      }
-    });
-  }
-});
+  componente.appendChild(botao);
+  componente.appendChild(menu);
+  modalCores.appendChild(componente);
 
-menu.addEventListener("click", function(e) {
-  e.stopPropagation();
-});
-
-componente.appendChild(botao);
-componente.appendChild(menu);
-modalCores.appendChild(componente);
-
-if (
-  isBalancos || isBanquetas || isCadeiras || isChaises ||
-  isEspreguicadeiras || isOmbrelones || isMesas ||
-  isPoltronas || isSofas
-) {
-  modalCores.style.setProperty("display", "flex", "important");
-  modalCores.style.setProperty("flex-direction", "column", "important");
 } else {
-  modalCores.style.setProperty("display", "none", "important");
+  const botaoWhatsApp = document.createElement("a");
+  botaoWhatsApp.className = "whatsapp-modal-botao";
+  botaoWhatsApp.href = "COLE_AQUI_O_LINK_DO_WHATSAPP";
+  botaoWhatsApp.target = "_blank";
+  botaoWhatsApp.rel = "noopener noreferrer";
+  botaoWhatsApp.innerHTML = `
+    <span>Converse no WhatsApp</span>
+  `;
+  modalCores.appendChild(botaoWhatsApp);
+}
+
+    if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isOmbrelones) {
+  modalCores.style.display = "flex";
+  modalCores.style.flexDirection = "column";
+} else {
+  modalCores.style.display = "none";
 }
   }
 

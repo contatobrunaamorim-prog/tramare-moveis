@@ -906,7 +906,9 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
 
 menu.addEventListener("click", function(e) {
   e.stopPropagation();
-  document.addEventListener("click", function(e) {
+});
+
+document.addEventListener("click", function(e) {
   if (!componente.contains(e.target)) {
     componente.classList.remove("aberto");
     botao.setAttribute("aria-expanded", "false");

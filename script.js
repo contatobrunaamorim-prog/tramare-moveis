@@ -806,16 +806,16 @@ if (modalCores) {
 
 if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isMesas || isPoltronas || isSofas || isOmbrelones) {
   const componente = document.createElement("div");
-  componente.className = "whatsapp-lojas-componente";
-  componente.style.setProperty("width", "230px", "important");
-componente.style.setProperty("max-width", "230px", "important");
+componente.className = "whatsapp-lojas-componente";
+componente.style.setProperty("width", "fit-content", "important");
+componente.style.setProperty("max-width", "100%", "important");
 componente.style.setProperty("margin", "0", "important");
 componente.style.setProperty("align-self", "flex-start", "important");
   
   const botao = document.createElement("button");
   botao.type = "button";
   botao.className = "whatsapp-lojas-botao whatsapp-modal-botao";
-  botao.style.setProperty("width", "230px", "important");
+  botao.style.setProperty("width", "100%", "important");
   botao.style.setProperty("height", "42px", "important");
   botao.style.setProperty("min-height", "42px", "important");
   botao.style.setProperty("font-size", "15px", "important");
@@ -839,9 +839,10 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
 
   const menu = document.createElement("div");
   menu.className = "whatsapp-lojas-menu";
-  menu.style.setProperty("width", "230px", "important");
-  menu.style.setProperty("min-width", "230px", "important");
-  menu.style.setProperty("max-width", "230px", "important");
+  menu.style.setProperty("width", "100%", "important");
+  menu.style.setProperty("min-width", "100%", "important");
+  menu.style.setProperty("max-width", "100%", "important");
+  menu.style.setProperty("box-sizing", "border-box", "important");
   menu.style.setProperty("top", "42px", "important");
 
  const cidadesAtuais = isOmbrelones

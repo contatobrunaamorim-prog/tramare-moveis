@@ -55,68 +55,27 @@ document.addEventListener("DOMContentLoaded", function () {
       });
   }
 
-  function aplicarFiltro() {
-    const valor = textoSelecionado();
-    const isTodas = valor === "todas";
+function aplicarFiltro() {
+  const categoriaSelecionada = filter.value.trim();
 
-    const produtosList = produtosContainer.querySelector(".produtos-list");
+  const itens = lista.querySelectorAll(".w-dyn-item");
 
-    const itens = produtosList
-      ? Array.from(produtosList.querySelectorAll(".w-dyn-item"))
-      : [];
+  itens.forEach(item => {
+    const categoria = item
+      .querySelector(".produto-categoria-dado")
+      ?.textContent.trim();
 
-    ocultarCapasCategorias();
+    const mostrar =
+      !categoriaSelecionada ||
+      categoria === categoriaSelecionada;
 
-    
-
-    if (isTodas) {
-      homeContainer.style.setProperty("display", "block", "important");
-      produtosContainer.style.setProperty("display", "none", "important");
-      if (left) left.style.display = "flex";
-      if (right) right.style.display = "flex";
-      resetScroll();
-      return;
-    }
-
-    let encontrou = false;
-
-    itens.forEach(function(item) {
-      const categoriaEl = item.querySelector(".produto-categoria-dado");
-
-      if (!categoriaEl) {
-        item.style.setProperty("display", "none", "important");
-        return;
-      }
-
-      const categoria = normalizar(categoriaEl.textContent);
-
-      if (categoria === valor) {
-        item.style.removeProperty("display");
-        encontrou = true;
-      } else {
-        item.style.setProperty("display", "none", "important");
-      }
-    });
-
-    if (encontrou) {
-      homeContainer.style.setProperty("display", "none", "important");
-      produtosContainer.style.setProperty("display", "block", "important");
-      if (produtosList) {
-        produtosList.style.removeProperty("display");
-        produtosList.style.removeProperty("width");
-      }
-    } else {
-      homeContainer.style.setProperty("display", "none", "important");
-      produtosContainer.style.setProperty("display", "block", "important");
-    }
-
-    if (left) left.style.display = "none";
-    if (right) right.style.display = "none";
-
-    resetScroll();
-  }
-
-  function aplicarFiltroComDelay() {
+    item.style.setProperty(
+      "display",
+      mostrar ? "" : "none",
+      "important"
+    );
+  });
+}
     aplicarFiltro();
     setTimeout(aplicarFiltro, 100);
     setTimeout(aplicarFiltro, 300);

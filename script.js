@@ -885,38 +885,28 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   botao.setAttribute("aria-expanded", aberto ? "true" : "false");
 
   if (aberto) {
-    requestAnimationFrame(() => {
-      const area = componente.closest(".modal-info") || modal;
-      const areaRect = area.getBoundingClientRect();
-      const botaoRect = botao.getBoundingClientRect();
-      const alturaMenu = menu.scrollHeight;
+  requestAnimationFrame(() => {
+    const alturaMenu = menu.scrollHeight;
 
-      const espacoAcima = botaoRect.top - areaRect.top;
-      const espacoAbaixo = areaRect.bottom - botaoRect.bottom;
+    componente.style.setProperty(
+      "transform",
+      `translateY(-${alturaMenu}px)`,
+      "important"
+    );
 
-      if (espacoAbaixo >= alturaMenu || espacoAbaixo >= espacoAcima) {
-        menu.style.setProperty("top", "42px", "important");
-        menu.style.setProperty("bottom", "auto", "important");
-        menu.style.setProperty("left", "0", "important");
-        menu.style.setProperty("right", "auto", "important");
-      } else {
-        menu.style.setProperty("top", "auto", "important");
-        menu.style.setProperty("bottom", "42px", "important");
-        menu.style.setProperty("left", "0", "important");
-        menu.style.setProperty("right", "auto", "important")
-      }
-    });
-  } else {
     menu.style.setProperty("top", "42px", "important");
     menu.style.setProperty("bottom", "auto", "important");
     menu.style.setProperty("left", "0", "important");
     menu.style.setProperty("right", "auto", "important");
-  }
+  });
+} else {
+  componente.style.removeProperty("transform");
+}
 });
 
-  menu.addEventListener("click", function(e) {
-    e.stopPropagation();
-  });
+menu.addEventListener("click", function(e) {
+  e.stopPropagation();
+});
 
   componente.appendChild(botao);
   componente.appendChild(menu);

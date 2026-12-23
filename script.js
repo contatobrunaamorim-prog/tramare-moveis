@@ -873,13 +873,36 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   });
 
   botao.addEventListener("click", function(e) {
-    e.preventDefault();
-    e.stopPropagation();
+  e.preventDefault();
+  e.stopPropagation();
 
-    const aberto = componente.classList.toggle("aberto");
+  const aberto = componente.classList.toggle("aberto");
 
-    botao.setAttribute("aria-expanded", aberto ? "true" : "false");
-  });
+  botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+
+  if (aberto) {
+    requestAnimationFrame(() => {
+      const area = componente.closest(".modal-info") || modal;
+      const areaRect = area.getBoundingClientRect();
+      const botaoRect = botao.getBoundingClientRect();
+      const alturaMenu = menu.scrollHeight;
+
+      const espacoAcima = botaoRect.top - areaRect.top;
+      const espacoAbaixo = areaRect.bottom - botaoRect.bottom;
+
+      if (espacoAbaixo >= alturaMenu || espacoAbaixo >= espacoAcima) {
+        menu.style.setProperty("top", "42px", "important");
+        menu.style.setProperty("bottom", "auto", "important");
+      } else {
+        menu.style.setProperty("top", "auto", "important");
+        menu.style.setProperty("bottom", "42px", "important");
+      }
+    });
+  } else {
+    menu.style.setProperty("top", "42px", "important");
+    menu.style.setProperty("bottom", "auto", "important");
+  }
+});
 
   menu.addEventListener("click", function(e) {
     e.stopPropagation();

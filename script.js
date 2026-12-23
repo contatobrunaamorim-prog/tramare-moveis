@@ -234,6 +234,46 @@ if (imageWrapper) {
   nextBtn.style.setProperty("top", "50%", "important");
   nextBtn.style.setProperty("transform", "translateY(-50%)", "important");
 }
+  // AJUSTE DAS SETAS EM TELA DIVIDIDA
+function ajustarSetasModal() {
+  if (!imageWrapper) return;
+
+  const telaDividida = window.innerWidth <= 1100;
+
+  if (telaDividida) {
+    imageWrapper.appendChild(prevBtn);
+    imageWrapper.appendChild(nextBtn);
+
+    [prevBtn, nextBtn].forEach(btn => {
+      btn.style.setProperty("top", "auto", "important");
+      btn.style.setProperty("bottom", "-45px", "important");
+      btn.style.setProperty("transform", "none", "important");
+    });
+
+    prevBtn.style.setProperty("left", "calc(50% - 40px)", "important");
+    prevBtn.style.setProperty("right", "auto", "important");
+
+    nextBtn.style.setProperty("left", "calc(50% + 10px)", "important");
+    nextBtn.style.setProperty("right", "auto", "important");
+
+  } else {
+    prevBtn.style.setProperty("left", "70px", "important");
+    prevBtn.style.setProperty("right", "auto", "important");
+    prevBtn.style.setProperty("top", "50%", "important");
+    prevBtn.style.setProperty("bottom", "auto", "important");
+    prevBtn.style.setProperty("transform", "translateY(-50%)", "important");
+
+    nextBtn.style.setProperty("right", "12px", "important");
+    nextBtn.style.setProperty("left", "auto", "important");
+    nextBtn.style.setProperty("top", "50%", "important");
+    nextBtn.style.setProperty("bottom", "auto", "important");
+    nextBtn.style.setProperty("transform", "translateY(-50%)", "important");
+  }
+}
+
+window.addEventListener("resize", ajustarSetasModal);
+ajustarSetasModal();
+  
   let modalCores = null;
 
   if (modalDescription) {

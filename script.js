@@ -807,6 +807,7 @@ if (modalCores) {
 if (isBalancos || isBanquetas || isCadeiras || isChaises || isEspreguicadeiras || isMesas || isPoltronas || isSofas || isOmbrelones) {
   const componente = document.createElement("div");
 componente.className = "whatsapp-lojas-componente";
+componente.style.setProperty("position", "relative", "important");
 componente.style.setProperty("width", "fit-content", "important");
 componente.style.setProperty("max-width", "100%", "important");
 componente.style.setProperty("margin", "0", "important");
@@ -844,6 +845,9 @@ botao.style.setProperty("padding", "0 35px 0 12px", "important");
   menu.style.setProperty("max-width", "100%", "important");
   menu.style.setProperty("box-sizing", "border-box", "important");
   menu.style.setProperty("top", "42px", "important");
+  menu.style.setProperty("position", "absolute", "important");
+  menu.style.setProperty("left", "0", "important");
+  menu.style.setProperty("right", "auto", "important");
 
  const cidadesAtuais = isOmbrelones
   ? cidadesOmbrelones

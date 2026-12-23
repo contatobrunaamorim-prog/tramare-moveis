@@ -397,7 +397,7 @@ if (modalDescription) {
   modalDescription.style.setProperty("font-size", "15px", "important");
   modalDescription.style.setProperty("line-height", "1.65", "important");
   modalDescription.style.setProperty("font-weight", "500", "important");
-  modalDescription.style.setProperty("font-family", "Arial, Helvetica, sans-serif", "important");
+  modalDescription.style.setProperty("font-family", '"Cocogoose Condensed Letterpress", sans-serif', "important");
   modalDescription.style.setProperty("color", "#333", "important");
 }
     if (modalDescription && descricao) {

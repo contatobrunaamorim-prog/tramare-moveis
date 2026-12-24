@@ -397,7 +397,7 @@ if (modalDescription) {
   modalDescription.style.setProperty("font-size", "15px", "important");
   modalDescription.style.setProperty("line-height", "1.65", "important");
   modalDescription.style.setProperty("font-weight", "500", "important");
-  modalDescription.style.setProperty("font-family", '"Cocogoose Condensed Letterpress Trial 1", sans-serif', "important");
+  modalDescription.style.setProperty("font-family", '"Instrument Sans", sans-serif', "important");
   modalDescription.style.setProperty("color", "#333", "important");
 }
     if (modalDescription && descricao) {
@@ -1433,3 +1433,15 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener("resize", agendarAjusteProdutos);
 });
 }
+
+// Ajusta somente o Ç nos nomes dos produtos
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".produto-card-nome").forEach(function(elemento) {
+    if (!elemento.textContent.includes("Ç")) return;
+
+    elemento.innerHTML = elemento.innerHTML.replace(
+      /Ç/g,
+      '<span class="letra-especial-balanco">Ç</span>'
+    );
+  });
+});

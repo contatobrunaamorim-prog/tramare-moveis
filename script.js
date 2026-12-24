@@ -1434,14 +1434,29 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 }
 
-// Ajusta somente o Ç nos nomes dos produtos
+// Ajusta somente o Ç no título do modal do produto
 document.addEventListener("DOMContentLoaded", function () {
-  document.querySelectorAll(".produto-card-nome").forEach(function(elemento) {
-    if (!elemento.textContent.includes("Ç")) return;
+  const tituloModal = document.querySelector(".modal-title");
 
-    elemento.innerHTML = elemento.innerHTML.replace(
+  if (!tituloModal) return;
+
+  function ajustarCedilha() {
+    if (!tituloModal.textContent.includes("Ç")) return;
+    if (tituloModal.querySelector(".letra-especial-balanco")) return;
+
+    tituloModal.innerHTML = tituloModal.innerHTML.replace(
       /Ç/g,
       '<span class="letra-especial-balanco">Ç</span>'
     );
+  }
+
+  const observer = new MutationObserver(ajustarCedilha);
+
+  observer.observe(tituloModal, {
+    childList: true,
+    subtree: true,
+    characterData: true
   });
+
+  ajustarCedilha();
 });

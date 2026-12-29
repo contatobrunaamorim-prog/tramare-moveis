@@ -1,11 +1,24 @@
 @media screen and (max-width: 768px) {
-  body .container-new-duplicado .produto-trigger .image-19-mobile {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
+
+  body .container-new-duplicado .produto-trigger {
     border-radius: 20px !important;
     overflow: hidden !important;
-    clip-path: inset(0 round 20px) !important;
+  }
+
+  body .container-new-duplicado .produto-trigger .image-19-mobile {
+    display: none !important;
+  }
+
+  body .container-new-duplicado .produto-trigger .image-19-copy {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 300px !important;
     object-fit: contain !important;
+    border-radius: 20px 20px 0 0 !important;
+  }
+
+  body .container-new-duplicado .produto-trigger .produto-card-info {
+    border-radius: 0 0 20px 20px !important;
   }
 }

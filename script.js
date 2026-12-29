@@ -1379,7 +1379,7 @@ if (isMobile) {
   principal.style.setProperty("border-radius", "18px", "important");
   principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
 }
-
+}
         trigger.querySelectorAll("img").forEach(function(other) {
           if (other !== principal) {
             other.style.setProperty("display", "none", "important");

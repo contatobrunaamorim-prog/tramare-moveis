@@ -1369,16 +1369,16 @@ document.addEventListener("DOMContentLoaded", function () {
           principal.style.setProperty("width", "100%", "important");
           principal.style.setProperty("height", "300px", "important");
           principal.style.setProperty("min-width", "0", "important");
-          principal.style.setProperty("object-fit", "contain", "important");
           principal.style.setProperty("position", "relative", "important");
 
           if (isMobile) {
-            principal.style.setProperty("border-radius", "20px", "important");
-            principal.style.setProperty("clip-path", "inset(0 round 20px)", "important");
-          } else {
-            principal.style.setProperty("border-radius", "18px", "important");
-            principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
-          }
+          principal.style.setProperty("object-fit", "cover", "important");
+          principal.style.setProperty("border-radius", "18px", "important");
+          principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
+        } else {
+          principal.style.setProperty("object-fit", "contain", "important");
+          principal.style.setProperty("border-radius", "18px", "important");
+         principal.style.setProperty("clip-path", "inset(0 round 18px)", "important");
         }
 
         trigger.querySelectorAll("img").forEach(function(other) {

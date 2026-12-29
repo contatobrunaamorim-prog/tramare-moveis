@@ -1343,6 +1343,29 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     } else {
       const isMobile = window.innerWidth <= 768;
+      // LIMPA SOMENTE OS ESTILOS RESIDUAIS DE SOFÁS
+lista.style.removeProperty("justify-items");
+
+lista.querySelectorAll(".produto-trigger").forEach(function(trigger) {
+  trigger.querySelectorAll("img").forEach(function(img) {
+    [
+      "display",
+      "visibility",
+      "opacity",
+      "width",
+      "height",
+      "min-height",
+      "max-height",
+      "object-fit",
+      "object-position",
+      "border-radius",
+      "position",
+      "margin"
+    ].forEach(function(propriedade) {
+      img.style.removeProperty(propriedade);
+    });
+  });
+});
 
       lista.style.setProperty("display", "grid", "important");
       lista.style.setProperty(
@@ -1361,7 +1384,7 @@ document.addEventListener("DOMContentLoaded", function () {
         trigger.style.setProperty("max-width", isMobile ? "100%" : "280px", "important");
         trigger.style.setProperty("min-width", "0", "important");
 
-        const principal = trigger.querySelector(".image-19-copy");
+        const principal = trigger.querySelector(".image-19-copy, .produto-img1");
         if (principal) {
           principal.style.setProperty("display", "block", "important");
           principal.style.setProperty("visibility", "visible", "important");

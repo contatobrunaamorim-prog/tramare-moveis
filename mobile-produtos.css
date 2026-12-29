@@ -1,41 +1,21 @@
 @media screen and (max-width: 768px) {
-
-  .container-new-duplicado .produtos-list {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    justify-content: center !important;
-    gap: 24px !important;
-    width: 100% !important;
-  }
-
-  .container-new-duplicado .produto-trigger {
-    display: flex !important;
-    flex-direction: column !important;
-    width: 100% !important;
-    max-width: 100% !important;
+  body .container-new-duplicado .produto-trigger {
     border-radius: 20px !important;
     overflow: hidden !important;
-    background: #ffffff !important;
-    padding: 0 !important;
   }
 
-  .container-new-duplicado .produto-trigger .image-19-copy,
-  .container-new-duplicado .produto-trigger .produto-img1 {
+  body .container-new-duplicado .produto-trigger .image-19-mobile {
+    display: block !important;
+    border-radius: 20px 20px 0 0 !important;
+    object-fit: contain !important;
+    width: 100% !important;
+  }
+
+  body .container-new-duplicado .produto-trigger .image-19-copy {
     display: none !important;
   }
 
-  .container-new-duplicado .produto-trigger .image-19-mobile {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
-    border-radius: 20px 20px 0 0 !important;
-    object-fit: contain !important;
-  }
-
-  .container-new-duplicado .produto-trigger .produto-card-info {
-    width: 100% !important;
+  body .container-new-duplicado .produto-trigger .produto-card-info {
     border-radius: 0 0 20px 20px !important;
-    background: #ffffff !important;
-    padding: 16px 12px !important;
   }
 }

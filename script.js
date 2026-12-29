@@ -1313,6 +1313,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (isSofa()) {
       lista.style.setProperty("display", "grid", "important");
       lista.style.setProperty("grid-template-columns", "1fr", "important");
+      lista.style.setProperty("grid-auto-flow", "row", "important");
+      lista.style.setProperty("grid-auto-rows", "auto", "important");
+      lista.style.setProperty("align-items", "start", "important");
       lista.style.setProperty("width", "100%", "important");
       lista.style.setProperty("justify-items", "center", "important");
       lista.style.setProperty("gap", "40px", "important");

@@ -1369,7 +1369,7 @@ document.addEventListener("DOMContentLoaded", function () {
           principal.style.setProperty("width", "100%", "important");
           principal.style.setProperty("height", "300px", "important");
           principal.style.setProperty("min-width", "0", "important");
-          principal.style.setProperty("object-fit", "contain", "important");
+          principal.style.setProperty("object-fit", isMobile ? "cover" : "contain", "important");
           principal.style.setProperty("position", "relative", "important");
 
 if (isMobile) {
